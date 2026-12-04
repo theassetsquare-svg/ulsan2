@@ -85,7 +85,7 @@ const PAGES = [
   n: 2, kw: '창원나이트', kwB: '창원 나이트', kwC: '창원 나이트클럽',
   slug: 'changwon-night', angle: 11, angleName: '인원별 공략형',
   region: '경남 창원시 성산구 상남동', regionShort: '창원시 성산구',
-  shop: '창원룰루랄라나이트', shopUrl: '/guide/changwon-lululala-night-guide-23/',
+  shop: '창원룰루랄라나이트', shopUrl: '/guide/changwon-lululala-night-guide-24/',
   group: 'A', staff: '미제휴', tel: '연락처 삭제(미제휴)', telRaw: '연락처 삭제(미제휴)',
   bg: '#6b1f3a', age: '만 27세 이상',
   title: '창원나이트 둘이서 가도 될까 상남동 상권 안내',
@@ -123,7 +123,7 @@ const PAGES = [
 <p>말하지 않으면 남는 자리로 배정된다. 원하는 위치가 있으면 전화할 때 한 줄로 말해두는 게 낫다. 창원 나이트 자리 배정은 이 세 가지 안에서 끝난다.</p>`,
       bridge: '이제 창원에서 어디로 가느냐가 남았다.' },
     { h2: '창원나이트 추천 — 창원룰루랄라나이트', body:
-      `<p>상남동 안에서 이름이 자주 오르내리는 곳이 <strong><a href="/guide/changwon-lululala-night-guide-23/">창원룰루랄라나이트</a></strong>다. 주소는 성산구 상남동 22-4, 지하 3층이다.</p>
+      `<p>상남동 안에서 이름이 자주 오르내리는 곳이 <strong><a href="/guide/changwon-lululala-night-guide-24/">창원룰루랄라나이트</a></strong>다. 주소는 성산구 상남동 22-4, 지하 3층이다.</p>
 <p>이곳은 <strong>만 27세 이상</strong>만 출입 가능하다. 월요일부터 토요일까지 영업하고, 공휴일과 공휴일 전날도 정상 운영으로 안내된다.</p>
 <p>상남동은 술집·홀·노래방이 한 블록에 겹쳐 있어 앞뒤 일정을 붙이기 좋다. 창원룰루랄라나이트를 기준으로 동선을 짜면 이동이 거의 없다.</p>`,
       bridge: '자리를 잡아두는 일만 남았다.' },
@@ -624,7 +624,7 @@ const PAGES = [
   n: 10, kw: '수원나이트', kwB: '수원 나이트', kwC: '수원 나이트클럽',
   slug: 'suwon-night', angle: 6, angleName: '오해 깨기형',
   region: '경기 수원시 권선구', regionShort: '수원시',
-  shop: '수원찬스돔나이트', shopUrl: '/area/suwon-chance-dome-night-21/',
+  shop: '수원찬스돔나이트', shopUrl: '/area/suwon-chance-dome-night-22/',
   group: 'B', bg: '#2a3f6b',
   title: '수원나이트 흔한 오해 정리 권선동 대형 홀 기준',
   desc: '수원나이트를 두고 도는 오해 네 가지를 하나씩 뒤집었다. 복장과 준비물, 좌석과 시간대까지 권선동 대형 홀 기준으로 정리했다.',
@@ -661,7 +661,7 @@ const PAGES = [
 <p>일반적으로 열 시 이전 연락, 열한 시 전 도착이 가장 무난하다. 좋은 자리와 좋은 시간대를 같이 가지는 방법이다. 수원 나이트 도착 시각을 앞당기라는 말이 여기서 나온다.</p>`,
       bridge: '기준이 될 만한 홀을 하나 본다.' },
     { h2: '수원나이트 추천 — 수원찬스돔나이트', body:
-      `<p>권선구 권선로 673에 있는 곳이 <strong><a href="/area/suwon-chance-dome-night-21/">수원찬스돔나이트</a></strong>다. 지번으로는 권선동 1019-9다.</p>
+      `<p>권선구 권선로 673에 있는 곳이 <strong><a href="/area/suwon-chance-dome-night-22/">수원찬스돔나이트</a></strong>다. 지번으로는 권선동 1019-9다.</p>
 <p>저녁 여섯 시에 열어 새벽 네 시에 닫는 것으로 안내된다. 룸이 150여 개 규모로 안내될 만큼 방 수가 많은 편이다.</p>
 <p>수원찬스돔나이트는 이십 대부터 사십 대까지 손님층이 넓다고 알려져 있다. 수원 나이트클럽 중에서 룸을 기준으로 고르는 팀이 자주 찾는 곳이다.</p>`,
       bridge: '문의 창구를 정리한다.' },
