@@ -190,10 +190,10 @@ setInterval(function(){
   if(idleTimer>=90&&!idleShown){
     idleShown=true;
     var messages=[
-      '아직 읽고 있지? 아래에 진짜 핵심이 있어!',
-      '여기서 멈추면 아까운 정보 놓쳐!',
-      '스크롤 내리면 숨겨진 팁이 기다리고 있어!',
-      '잠깐! 이 글의 클라이막스는 아직 안 나왔어!'
+      '아래에 찾아가는 길이 있어요',
+      '여는 시간은 아래쪽에 있어요',
+      '자주 묻는 것도 아래에 있어요',
+      '조금 더 내리면 정리한 글이 나와요'
     ];
     showRewardPopup('👀',messages[Math.floor(Math.random()*messages.length)],'스크롤을 내려봐!');
   }
@@ -341,21 +341,21 @@ function checkTimeLocks(){
     }else{
       el.classList.add('unlocked');
       addXP(15);
-      showRewardPopup('🔓','비밀 콘텐츠 해제!','숨겨진 내용이 공개되었어요');
+      showRewardPopup('🔓','나머지 글이 열렸어요','이어서 읽어 보세요');
     }
   }
 }
 
 // ===== 6. VARIABLE REWARD POPUPS =====
 var RANDOM_REWARDS=[
-  {emoji:'💡',title:'알고 있었어?',desc:'울산 나이트 평균 체류시간은 3시간이래. 넌 지금 진정한 나이터!'},
-  {emoji:'🎯',title:'읽기 집중력 UP!',desc:'지금 읽기 속도가 최적이야. 이 페이스 유지해!'},
-  {emoji:'🔥',title:'핫 리더!',desc:'상위 10% 독자보다 오래 읽고 있어. 진짜 관심 있구나!'},
-  {emoji:'🌟',title:'스타 리더!',desc:'이 블로그를 이렇게 꼼꼼히 읽는 사람 드물어.'},
-  {emoji:'🎶',title:'재미있는 사실!',desc:'챔피언나이트 DJ는 매주 300곡 이상 준비한대.'},
-  {emoji:'🍻',title:'꿀정보!',desc:'하이볼은 11시 전에 주문하면 기다림 없이 바로 받아.'},
-  {emoji:'✨',title:'보너스 팁!',desc:'단체석 예약은 카톡으로 하면 자리 보장돼.'},
-  {emoji:'🏅',title:'리딩 마스터!',desc:'벌써 '+data.articlesRead.length+'편 읽었네! 곧 전체 완독이야!'}
+  {emoji:'💡',title:'나서기 전에',desc:'신분증은 사진 말고 실물로 챙기세요.'},
+  {emoji:'🎯',title:'전화 한 통',desc:'오늘 여는지, 몇 시에 닫는지 먼저 물어보세요.'},
+  {emoji:'🔥',title:'만날 자리',desc:'가게 앞보다 역 출구에서 만나는 편이 덜 엇갈려요.'},
+  {emoji:'🌟',title:'돌아오는 길',desc:'한 잔이라도 마셨다면 차는 두고 택시를 타세요.'},
+  {emoji:'🎶',title:'소리가 크다면',desc:'스피커에서 두어 걸음만 물러나도 귀가 편해요.'},
+  {emoji:'🍻',title:'물 한 잔',desc:'술 사이에 물을 섞어 마시면 다음 날이 달라요.'},
+  {emoji:'✨',title:'여럿이 간다면',desc:'사람 수가 바뀌면 바로 다시 알려 주세요.'},
+  {emoji:'🏅',title:'여기까지 읽었어요',desc:'지금까지 '+data.articlesRead.length+'편을 읽었어요.'}
 ];
 
 function showRewardPopup(emoji,title,desc){
@@ -374,21 +374,9 @@ function showRewardPopup(emoji,title,desc){
   setTimeout(function(){el.classList.remove('show');rewardShowing=false},4000);
 }
 
-// ===== 7. SOCIAL PROOF =====
-function initSocialProof(){
-  var sp=document.getElementById('socialProof');
-  var spText=document.getElementById('spText');
-  if(!sp||!spText)return;
-  var baseReaders=12+Math.floor(Math.random()*23);
-  function updateSP(){
-    var fluctuation=Math.floor(Math.random()*7)-3;
-    var current=Math.max(8,baseReaders+fluctuation);
-    spText.textContent='지금 '+current+'명이 이 글을 읽는 중';
-  }
-  setTimeout(function(){sp.classList.add('show');updateSP()},8000);
-  setInterval(updateSP,15000+Math.floor(Math.random()*10000));
-}
-initSocialProof();
+// ===== 7. 읽는 사람 수 칸 =====
+// 2026-12-27: 무작위로 만든 「지금 N명이 읽는 중」을 뺐다. 셀 수 없는 숫자는 보이지 않는다.
+(function(){var sp=document.getElementById('socialProof');if(sp&&sp.parentNode)sp.parentNode.removeChild(sp);})();
 
 // ===== 8. STREAK SYSTEM =====
 function checkStreak(){
@@ -434,7 +422,7 @@ function trackArticle(){
   if(data.articlesRead.length===10){
     earnBadge('all_read','전체 10편 완독');
     setTimeout(function(){
-      showRewardPopup('🏆','전설의 독자!','10편 전부 읽었어! 진정한 울산 나이트 마스터!');
+      showRewardPopup('🏆','열 편을 다 읽었어요','가게 쪽에서 주소와 여는 시간도 확인해 보세요');
     },2000);
   }
 }
@@ -515,7 +503,7 @@ var handleScroll=throttle(function(){
   if(p>=25&&!scrollMilestones[25]){scrollMilestones[25]=true;addXP(5);}
   if(p>=50&&!scrollMilestones[50]){scrollMilestones[50]=true;addXP(10);}
   if(p>=75&&!scrollMilestones[75]){scrollMilestones[75]=true;addXP(10);
-    showRewardPopup('📖','75% 읽었어!','거의 다 왔다! 끝까지 읽으면 보너스 XP!');}
+    showRewardPopup('📖','75% 읽었어!','조금만 더 읽으면 끝이에요');}
   if(p>=100&&!scrollMilestones[100]){scrollMilestones[100]=true;addXP(20);}
 
   // Achievement popup (85%)
@@ -600,7 +588,7 @@ function checkEasterEggs(){
     easterEggShown['10min']=true;
     var ees10=document.querySelectorAll('.easter-egg[data-trigger="10min"]');
     for(var ej=0;ej<ees10.length;ej++)ees10[ej].classList.add('revealed');
-    showRewardPopup('💎','레어 콘텐츠!','10분 독자에게만 공개되는 비밀 정보!');
+    showRewardPopup('💎','오래 읽었네요','눈도 잠깐 쉬어 가세요');
     addXP(30);
     earnBadge('10min_reader','10분 이상 독서');
   }
