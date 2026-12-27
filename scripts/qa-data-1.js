@@ -189,7 +189,7 @@ module.exports = [
 {
   name: '부산아시아드나이트', slug: 'busan-asiad',
   area: '경상', region: '부산 동래구 온천동', ogBg: 'black',
-  adv: { staff: '새우깡', tel: '010-3614-1056' },
+  adv: { staff: '담당자', tel: null },
   nightUrl: '/guide/busan-asiad-night/',
   hook: '지하 두 층을 다 쓰는가',
   title: '부산아시아드나이트는 지하 두 층을 다 쓸까',

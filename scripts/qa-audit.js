@@ -7,7 +7,7 @@ const ROOT = path.join(__dirname, '..');
 
 const ADV = {
   '울산챔피언나이트': ['담당자', '카카오톡 besta12'],
-  '불광동호박나이트': ['손흥민', '010-2221-1937'],
+  '불광동호박나이트': ['담당자', '카카오톡 besta12'],
   '창원룰루랄라나이트': ['미제휴', '연락처 삭제(미제휴)'],
   '청담나이트': ['펩시맨', '010-5655-4866'],
 };
@@ -160,7 +160,7 @@ let sim;
   const bad = [];
   for (const v of VENUES) {
     const tels = [...new Set(tag(docs[v.slug], /(01[016-9]-\d{3,4}-\d{4})/g))];
-    const names = ['담당자', '손흥민', '미제휴', '펩시맨'].filter(n => docs[v.slug].includes(n));
+    const names = ['담당자', '광고문의', '미제휴', '펩시맨'].filter(n => docs[v.slug].includes(n));
     if (ADV[v.name]) {
       const [staff, tel] = ADV[v.name];
       if (tels.length !== 1 || tels[0] !== tel) bad.push(`${v.slug}:번호${tels.join('|') || '없음'}`);
@@ -177,7 +177,7 @@ let sim;
   const homeTel = [...new Set(tag(home, /(01[016-9]-\d{3,4}-\d{4})/g))];
   if (homeTel.length !== 1 || homeTel[0] !== HOME_STAFF[1]) bad.push(`home:번호 ${homeTel.join('|') || '없음'}`);
   if (!home.includes(HOME_STAFF[0])) bad.push('home:담당자 없음');
-  const homeOther = ['손흥민', '미제휴', '펩시맨'].filter(n => home.includes(n));
+  const homeOther = ['광고문의', '미제휴', '펩시맨'].filter(n => home.includes(n));
   if (homeOther.length) bad.push(`home:타담당 ${homeOther.join(',')}`);
   push('G10', bad.length === 0, bad.length ? bad.slice(0, 6).join(' ') : '홈=담당자· 광고주 4곳 자기담당 · 나머지 36곳 번호 0');
 }

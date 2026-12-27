@@ -25,8 +25,8 @@ const PAGES = [
   { slug: 'vs',         brand: '울산챔피언나이트', staff: '춘 자', topic: '비교 후기',        hook: '어디가 나을까',      tel: null },
   { slug: 'food',       brand: '울산챔피언나이트', staff: '춘 자', topic: '먹거리 후기',      hook: '안주가 달랐다',      tel: null },
   { slug: 'safety',     brand: '울산챔피언나이트', staff: '춘 자', topic: '안전 후기',        hook: '걱정 뚝',            tel: null },
-  // 불광동호박나이트는 담당자 허용표에 따라 손흥민 010-2221-1937
-  { slug: 'bulgwang',   brand: '불광동호박나이트', staff: '손흥민', topic: '예약 안내',        hook: '은평구 불광동',      tel: '010-2221-1937' },
+  // 불광동호박나이트는 담당자 허용표에 따라 광고문의 카톡 besta12
+  { slug: 'bulgwang',   brand: '불광동호박나이트', staff: '광고문의', topic: '예약 안내',        hook: '은평구 불광동',      tel: null },
 ];
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
