@@ -12,7 +12,7 @@ const ADS = {
   '청담나이트':      { nick: '펩시맨', tel: '010-5655-4866' },
   '답십리미라클나이트': { nick: null, tel: null },
   '부산아시아드나이트': { nick: null, tel: null },
-  '대전세븐나이트':   { nick: '영탁',   tel: '010-7770-0869' },
+  '대전세븐나이트':   { nick: null,   tel: null },
 };
 // ★지역 키워드 페이지 → 연결된 광고주 (전화번호는 넣고, 타 가게이름은 넣지 않는다)
 const AD_PAGES = {

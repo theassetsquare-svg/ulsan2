@@ -370,7 +370,6 @@ module.exports = [
 {
   name: '대전세븐나이트', slug: 'daejeon-seven',
   area: '충청', region: '대전 중구 유천동', ogBg: 'yellow',
-  adv: { staff: '영탁', tel: '010-7770-0869' },
   nightUrl: '/guide/daejeon-seven-night/',
   hook: '유천동 어디쯤에 있는가',
   title: '대전세븐나이트, 유천동 어디쯤에 있는 걸까',
