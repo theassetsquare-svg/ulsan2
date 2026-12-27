@@ -196,7 +196,7 @@ function dedupeMeta(h) {
       h = setMeta(h, 'p', 'og:image:width', '1200');
       h = setMeta(h, 'p', 'og:image:height', '1200');
       h = setMeta(h, 'p', 'og:image:type', 'image/png');
-      h = setMeta(h, 'p', 'og:image:alt', '통장에 4,300원 남은 날 붙인 종이 한 장 — 1,000일의 기록');
+      h = setMeta(h, 'p', 'og:image:alt', '통장에 4,300원 남은 날 붙인 종이 한 장');
       h = setMeta(h, 'n', 'twitter:card', 'summary');
       h = setMeta(h, 'n', 'twitter:image', abs);
       h = setMeta(h, 'n', 'thumbnail', abs);
